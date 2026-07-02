@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YouTube Clone</title>
+    <link rel="stylesheet" href="style.css" /> 
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="yt-header">
+  <button class="icon-btn" aria-label="Menu">☰</button>
+  <a href="#" class="yt-logo">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg"
+         alt="YouTube Logo"
+         height="25">
+    </a>
+  <div class="header-spacer"></div>
+  <div class="search-bar">
+    <input type="text" placeholder="Search" />
+    <button class="search-btn" aria-label="Search">🔍</button>
+  </div>
+  <div class="header-spacer"></div>
+  <div class="header-icons">
+    <button class="icon-btn" aria-label="Upload">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
+    </button>
+    <button class="icon-btn" aria-label="Notifications">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+      <span class="notif-badge">9+</span>
+    </button>
+    <div class="avatar">PR</div>
+  </div>
+</header>
+
+<div class="yt-layout">
+  <!-- SIDEBAR -->
+  <nav class="sidebar">
+    <a href="#" class="sidebar-item active"><span class="si-icon">🏠</span><span>Home</span></a>
+    <a href="#" class="sidebar-item"><span class="si-icon">🎬</span><span>Shorts</span></a>
+    <a href="#" class="sidebar-item"><span class="si-icon">📺</span><span>Subscriptions</span></a>
+    <div class="sidebar-divider"></div>
+    <a href="#" class="sidebar-item"><span class="si-icon">📁</span><span>You</span></a>
+    <a href="#" class="sidebar-item"><span class="si-icon">🕐</span><span>History</span></a>
+    <a href="#" class="sidebar-item"><span class="si-icon">▶️</span><span>Playlists</span></a>
+    <a href="#" class="sidebar-item"><span class="si-icon">👍</span><span>Liked videos</span></a>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section-title">Subscriptions</div>
+    <div class="sidebar-sub"><div class="sub-dot" style="background:#e53935">C</div><span>CodeWithHarry</span></div>
+    <div class="sidebar-sub"><div class="sub-dot" style="background:#1e88e5">AC</div><span>Apna college</span></div>
+    <div class="sidebar-sub"><div class="sub-dot" style="background:#43a047">AR</div><span>AR RoboTics </span></div>
+    <div class="sidebar-sub"><div class="sub-dot" style="background:#8e24aa">MR</div><span>Mr. Bean</span></div>
+    <div class="sidebar-sub"><div class="sub-dot" style="background:#f4511e">M</div><span>Mark Rober</span></div>
+    <div class="sidebar-divider"></div>
+    <div class="sidebar-section-title">Explore</div>
+    <a href="#" class="sidebar-item"><span class="si-icon">🔥</span><span>Trending</span></a>
+    <a href="#" class="sidebar-item"><span class="si-icon">🎵</span><span>Music</span></a>
+    <a href="#" class="sidebar-item"><span class="si-icon">🎮</span><span>Gaming</span></a>
+    <a href="#" class="sidebar-item"><span class="si-icon">📰</span><span>News</span></a>
+    <a href="#" class="sidebar-item"><span class="si-icon">⚽</span><span>Sports</span></a>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="main-content">
+    <!-- CHIPS -->
+    <div class="chips-bar">
+      <button class="chip active" onclick="setChip(this)">All</button>
+      <button class="chip" onclick="setChip(this)">Gaming</button>
+      <button class="chip" onclick="setChip(this)">Music</button>
+      <button class="chip" onclick="setChip(this)">Live</button>
+      <button class="chip" onclick="setChip(this)">Science</button>
+      <button class="chip" onclick="setChip(this)">Technology</button>
+      <button class="chip" onclick="setChip(this)">Comedy</button>
+      <button class="chip" onclick="setChip(this)">Sports</button>
+      <button class="chip" onclick="setChip(this)">News</button>
+      <button class="chip" onclick="setChip(this)">Cooking</button>
+      <button class="chip" onclick="setChip(this)">Travel</button>
+      <button class="chip" onclick="setChip(this)">Education</button>
+    </div>
+
+    <!-- VIDEO GRID -->
+    <div class="video-grid" id="videoGrid"></div>
+  </main>
+</div>
+</body>
+</html>
